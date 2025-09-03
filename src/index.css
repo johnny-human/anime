@@ -1,0 +1,23 @@
+:root {
+--bg: #0b0b10;
+}
+
+
+html, body, #root { height: 100%; }
+body {
+margin: 0;
+background: radial-gradient(1200px 600px at 20% 10%, rgba(139,92,246,0.15), transparent),
+radial-gradient(1000px 500px at 80% 30%, rgba(56,189,248,0.10), transparent),
+var(--bg);
+-webkit-font-smoothing: antialiased;
+-moz-osx-font-smoothing: grayscale;
+}
+
+
+/* Optional: subtle hover transform so the glow stands out */
+.glow-button {
+transition: transform 180ms ease;
+}
+.glow-button:hover {
+transform: translateY(-1px);
+}
